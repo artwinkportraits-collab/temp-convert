@@ -25,4 +25,4 @@ Run the test suite with:
 pytest
 ```
 
-This project is intended as a simple exmaple for learning the pull request workflow.
+This project is intended as a simple example for learning the pull request workflow.
